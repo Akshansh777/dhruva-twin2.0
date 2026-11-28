@@ -1,0 +1,6 @@
+{
+  "name": "Dhruva-Twin: Indian Antarctic Station Digital Twin",
+  "description": "Client-side digital twin dashboard for remote Indian research stations featuring edge physics simulation, predictive degradation, and mission control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
